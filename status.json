@@ -1,0 +1,13 @@
+{
+  "state": "waiting",
+  "alarm": false,
+  "game_id": "401910058",
+  "game": "New Orleans Pelicans at Portland Trail Blazers",
+  "opponent": "New Orleans Pelicans",
+  "game_start_utc": "2026-11-29T23:00:00+00:00",
+  "final_check_il": "2026-11-30T01:00:00+02:00",
+  "alarm_at_il": "2026-11-30T08:00:00+02:00",
+  "injury_status": "לא ברשימת הפציעות",
+  "report_game": "401910058",
+  "updated_utc": "2026-11-29T18:01:56.752764+00:00"
+}
