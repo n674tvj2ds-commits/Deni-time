@@ -56,8 +56,11 @@ def notify(title, msg, click=None, ask=False):
         try:
             req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(payload).encode("utf-8"),
                                          headers={"Content-Type": "application/json"})
-            urllib.request.urlopen(req, timeout=20)
+            with urllib.request.urlopen(req, timeout=20) as r:
+                code = r.status
             sent += 1
+            # masked on purpose: the repo (and its logs) may be public and the topic name works like a password
+            print(f"sent to topic #{i}: {name[:3]}...{name[-2:]} ({len(name)} chars), HTTP {code}, buttons={'actions' in payload}")
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", "replace")[:200]
             problems.append(f"topic #{i}: ntfy answered HTTP {e.code} {body}")
