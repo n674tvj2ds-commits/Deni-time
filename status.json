@@ -1,13 +1,11 @@
 {
-  "state": "alarm",
-  "alarm": true,
-  "game_id": "401910074",
-  "game": "Minnesota Timberwolves at Portland Trail Blazers",
-  "opponent": "Minnesota Timberwolves",
-  "game_start_utc": "2026-12-02T04:00:00+00:00",
-  "final_check_il": "2026-12-02T06:00:00+02:00",
-  "alarm_at_il": "2026-12-02T13:00:00+02:00",
-  "injury_status": "בהרכב",
+  "state": "no_game",
+  "alarm": false,
+  "game_id": null,
+  "game": null,
+  "opponent": null,
+  "game_start_utc": null,
+  "injury_status": null,
   "report_game": "401910074",
-  "updated_utc": "2026-12-02T05:59:21.559897+00:00"
+  "updated_utc": "2026-12-02T12:54:11.429383+00:00"
 }
