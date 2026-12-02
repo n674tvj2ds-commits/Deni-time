@@ -153,8 +153,8 @@ def player_status():
     return None
 
 
-def participation(event_id):
-    """From the live box score: 'played', 'dnp', or None if it is not available yet."""
+def espn_participation(event_id):
+    """ESPN live box score: 'played', 'dnp', or None if it is not available yet."""
     try:
         data = get(f"{BASE}/summary?event={event_id}")
     except Exception:
@@ -167,6 +167,50 @@ def participation(event_id):
                         return "dnp"
                     if a.get("starter") or a.get("stats"):
                         return "played"
+    return None
+
+
+NBA_LIVE = "https://cdn.nba.com/static/json/liveData"
+
+
+def nba_participation():
+    """NBA.com live box score (second source): 'played' if he has minutes or is in the starting five,
+    'dnp' if he is listed as inactive, or None if it is not available. Never raises."""
+    try:
+        games = get(f"{NBA_LIVE}/scoreboard/todaysScoreboard_00.json").get("scoreboard", {}).get("games", [])
+        gid = None
+        for g in games:
+            tri = {g.get("homeTeam", {}).get("teamTricode"), g.get("awayTeam", {}).get("teamTricode")}
+            if "POR" in tri:
+                gid = g.get("gameId")
+                break
+        if not gid:
+            return None
+        box = get(f"{NBA_LIVE}/boxscore/boxscore_{gid}.json").get("game", {})
+    except Exception:
+        return None
+    for side in ("homeTeam", "awayTeam"):
+        for pl in box.get(side, {}).get("players", []):
+            names = f'{pl.get("name", "")} {pl.get("familyName", "")}'.lower()
+            if PLAYER.lower() not in names:
+                continue
+            m = re.match(r"PT(\d+)M([\d.]+)S", (pl.get("statistics") or {}).get("minutes") or "")
+            has_minutes = bool(m) and (int(m.group(1)) > 0 or float(m.group(2)) > 0)
+            if has_minutes or str(pl.get("starter")) == "1" or str(pl.get("played")) == "1":
+                return "played"
+            if (pl.get("status") or "").upper() == "INACTIVE":
+                return "dnp"
+    return None
+
+
+def participation(event_id):
+    """Combines ESPN and NBA.com: if either one shows he played, he played."""
+    a, b = espn_participation(event_id), nba_participation()
+    print(f"participation: espn={a} nba={b}")
+    if "played" in (a, b):
+        return "played"
+    if "dnp" in (a, b):
+        return "dnp"
     return None
 
 
