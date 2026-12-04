@@ -1,6 +1,6 @@
 {
-  "state": "alarm",
-  "alarm": true,
+  "state": "done",
+  "alarm": false,
   "game_id": "401910089",
   "game": "Utah Jazz at Portland Trail Blazers",
   "opponent": "Utah Jazz",
@@ -9,5 +9,5 @@
   "alarm_at_il": "2026-12-04T12:00:00+02:00",
   "injury_status": "בהרכב",
   "report_game": "401910089",
-  "updated_utc": "2026-12-04T03:12:52.583793+00:00"
+  "updated_utc": "2026-12-04T10:29:32.031042+00:00"
 }
