@@ -1,13 +1,11 @@
 {
-  "state": "done",
+  "state": "no_game",
   "alarm": false,
-  "game_id": "401910089",
-  "game": "Utah Jazz at Portland Trail Blazers",
-  "opponent": "Utah Jazz",
-  "game_start_utc": "2026-12-04T03:00:00+00:00",
-  "final_check_il": "2026-12-04T05:00:00+02:00",
-  "alarm_at_il": "2026-12-04T12:00:00+02:00",
-  "injury_status": "בהרכב",
+  "game_id": null,
+  "game": null,
+  "opponent": null,
+  "game_start_utc": null,
+  "injury_status": null,
   "report_game": "401910089",
-  "updated_utc": "2026-12-04T10:29:32.031042+00:00"
+  "updated_utc": "2026-12-04T11:28:47.786793+00:00"
 }
