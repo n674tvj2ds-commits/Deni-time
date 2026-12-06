@@ -1,6 +1,6 @@
 {
-  "state": "alarm",
-  "alarm": true,
+  "state": "done",
+  "alarm": false,
   "game_id": "401909453",
   "game": "Memphis Grizzlies at Portland Trail Blazers",
   "opponent": "Memphis Grizzlies",
@@ -9,5 +9,5 @@
   "alarm_at_il": "2026-12-06T12:00:00+02:00",
   "injury_status": "בהרכב",
   "report_game": "401909453",
-  "updated_utc": "2026-12-06T03:46:47.948676+00:00"
+  "updated_utc": "2026-12-06T10:44:38.193748+00:00"
 }
