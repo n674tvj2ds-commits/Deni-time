@@ -1,13 +1,13 @@
 {
-  "state": "waiting",
-  "alarm": false,
+  "state": "alarm",
+  "alarm": true,
   "game_id": "401909453",
   "game": "Memphis Grizzlies at Portland Trail Blazers",
   "opponent": "Memphis Grizzlies",
   "game_start_utc": "2026-12-06T03:00:00+00:00",
   "final_check_il": "2026-12-06T05:00:00+02:00",
   "alarm_at_il": "2026-12-06T12:00:00+02:00",
-  "injury_status": "לא ברשימת הפציעות",
+  "injury_status": "בהרכב",
   "report_game": "401909453",
-  "updated_utc": "2026-12-05T17:28:40.797433+00:00"
+  "updated_utc": "2026-12-06T03:46:47.948676+00:00"
 }
