@@ -1,11 +1,13 @@
 {
-  "state": "no_game",
+  "state": "waiting",
   "alarm": false,
-  "game_id": null,
-  "game": null,
-  "opponent": null,
-  "game_start_utc": null,
+  "game_id": "401910097",
+  "game": "Atlanta Hawks at Portland Trail Blazers",
+  "opponent": "Atlanta Hawks",
+  "game_start_utc": "2026-12-13T03:00:00+00:00",
+  "final_check_il": "2026-12-13T05:00:00+02:00",
+  "alarm_at_il": "2026-12-13T12:00:00+02:00",
   "injury_status": null,
   "report_game": "401938765",
-  "updated_utc": "2026-12-11T09:02:02.174379+00:00"
+  "updated_utc": "2026-12-11T15:25:11.598251+00:00"
 }
