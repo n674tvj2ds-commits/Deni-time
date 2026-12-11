@@ -1,13 +1,11 @@
 {
-  "state": "alarm",
-  "alarm": true,
-  "game_id": "401938765",
-  "game": "Portland Trail Blazers at Dallas Mavericks",
-  "opponent": "Dallas Mavericks",
-  "game_start_utc": "2026-12-11T01:00:00+00:00",
-  "final_check_il": "2026-12-11T03:00:00+02:00",
-  "alarm_at_il": "2026-12-11T10:00:00+02:00",
-  "injury_status": "בהרכב",
+  "state": "no_game",
+  "alarm": false,
+  "game_id": null,
+  "game": null,
+  "opponent": null,
+  "game_start_utc": null,
+  "injury_status": null,
   "report_game": "401938765",
-  "updated_utc": "2026-12-11T02:11:46.211979+00:00"
+  "updated_utc": "2026-12-11T09:02:02.174379+00:00"
 }
