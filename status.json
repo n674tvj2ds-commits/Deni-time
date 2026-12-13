@@ -1,6 +1,6 @@
 {
-  "state": "alarm",
-  "alarm": true,
+  "state": "done",
+  "alarm": false,
   "game_id": "401910097",
   "game": "Atlanta Hawks at Portland Trail Blazers",
   "opponent": "Atlanta Hawks",
@@ -9,5 +9,5 @@
   "alarm_at_il": "2026-12-13T12:00:00+02:00",
   "injury_status": "בהרכב",
   "report_game": "401910097",
-  "updated_utc": "2026-12-13T03:13:21.732379+00:00"
+  "updated_utc": "2026-12-13T10:34:57.241172+00:00"
 }
