@@ -1,6 +1,6 @@
 {
-  "state": "alarm",
-  "alarm": true,
+  "state": "done",
+  "alarm": false,
   "game_id": "401910116",
   "game": "Denver Nuggets at Portland Trail Blazers",
   "opponent": "Denver Nuggets",
@@ -9,5 +9,5 @@
   "alarm_at_il": "2026-12-16T13:00:00+02:00",
   "injury_status": "בהרכב",
   "report_game": "401910116",
-  "updated_utc": "2026-12-16T04:33:32.656722+00:00"
+  "updated_utc": "2026-12-16T11:19:42.474602+00:00"
 }
