@@ -1,13 +1,13 @@
 {
-  "state": "waiting",
-  "alarm": false,
+  "state": "alarm",
+  "alarm": true,
   "game_id": "401910116",
   "game": "Denver Nuggets at Portland Trail Blazers",
   "opponent": "Denver Nuggets",
   "game_start_utc": "2026-12-16T04:00:00+00:00",
   "final_check_il": "2026-12-16T06:00:00+02:00",
   "alarm_at_il": "2026-12-16T13:00:00+02:00",
-  "injury_status": "לא ברשימת הפציעות",
+  "injury_status": "בהרכב",
   "report_game": "401910116",
-  "updated_utc": "2026-12-15T17:11:51.654378+00:00"
+  "updated_utc": "2026-12-16T04:33:32.656722+00:00"
 }
