@@ -1,13 +1,13 @@
 {
-  "state": "waiting",
-  "alarm": false,
+  "state": "alarm",
+  "alarm": true,
   "game_id": "401910130",
   "game": "Portland Trail Blazers at Indiana Pacers",
   "opponent": "Indiana Pacers",
   "game_start_utc": "2026-12-18T00:00:00+00:00",
   "final_check_il": "2026-12-18T02:00:00+02:00",
   "alarm_at_il": "2026-12-18T09:00:00+02:00",
-  "injury_status": "לא ברשימת הפציעות",
+  "injury_status": "בהרכב",
   "report_game": "401910130",
-  "updated_utc": "2026-12-17T17:11:47.389797+00:00"
+  "updated_utc": "2026-12-18T00:30:20.750243+00:00"
 }
