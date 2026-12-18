@@ -1,6 +1,6 @@
 {
-  "state": "alarm",
-  "alarm": true,
+  "state": "done",
+  "alarm": false,
   "game_id": "401910130",
   "game": "Portland Trail Blazers at Indiana Pacers",
   "opponent": "Indiana Pacers",
@@ -9,5 +9,5 @@
   "alarm_at_il": "2026-12-18T09:00:00+02:00",
   "injury_status": "בהרכב",
   "report_game": "401910130",
-  "updated_utc": "2026-12-18T00:30:20.750243+00:00"
+  "updated_utc": "2026-12-18T07:03:17.319540+00:00"
 }
