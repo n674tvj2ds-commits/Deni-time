@@ -1,13 +1,11 @@
 {
-  "state": "alarm",
-  "alarm": true,
-  "game_id": "401910145",
-  "game": "Portland Trail Blazers at Charlotte Hornets",
-  "opponent": "Charlotte Hornets",
-  "game_start_utc": "2026-12-19T23:00:00+00:00",
-  "final_check_il": "2026-12-20T01:00:00+02:00",
-  "alarm_at_il": "2026-12-20T08:00:00+02:00",
-  "injury_status": "בהרכב",
+  "state": "no_game",
+  "alarm": false,
+  "game_id": null,
+  "game": null,
+  "opponent": null,
+  "game_start_utc": null,
+  "injury_status": null,
   "report_game": "401910145",
-  "updated_utc": "2026-12-20T00:01:52.125118+00:00"
+  "updated_utc": "2026-12-20T10:30:54.655802+00:00"
 }
