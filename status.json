@@ -1,13 +1,11 @@
 {
-  "state": "alarm",
-  "alarm": true,
-  "game_id": "401910162",
-  "game": "Portland Trail Blazers at Brooklyn Nets",
-  "opponent": "Brooklyn Nets",
-  "game_start_utc": "2026-12-22T00:30:00+00:00",
-  "final_check_il": "2026-12-22T02:30:00+02:00",
-  "alarm_at_il": "2026-12-22T09:30:00+02:00",
-  "injury_status": "בהרכב",
+  "state": "no_game",
+  "alarm": false,
+  "game_id": null,
+  "game": null,
+  "opponent": null,
+  "game_start_utc": null,
+  "injury_status": null,
   "report_game": "401910162",
-  "updated_utc": "2026-12-22T04:18:00.872822+00:00"
+  "updated_utc": "2026-12-22T11:54:05.252432+00:00"
 }
