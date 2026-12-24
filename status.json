@@ -1,13 +1,11 @@
 {
-  "state": "alarm",
-  "alarm": true,
-  "game_id": "401910175",
-  "game": "Portland Trail Blazers at Boston Celtics",
-  "opponent": "Boston Celtics",
-  "game_start_utc": "2026-12-24T00:30:00+00:00",
-  "final_check_il": "2026-12-24T02:30:00+02:00",
-  "alarm_at_il": "2026-12-24T09:30:00+02:00",
-  "injury_status": "בהרכב",
+  "state": "no_game",
+  "alarm": false,
+  "game_id": null,
+  "game": null,
+  "opponent": null,
+  "game_start_utc": null,
+  "injury_status": null,
   "report_game": "401910175",
-  "updated_utc": "2026-12-24T02:37:54.124510+00:00"
+  "updated_utc": "2026-12-24T09:21:28.797302+00:00"
 }
