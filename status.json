@@ -1,13 +1,13 @@
 {
-  "state": "waiting",
-  "alarm": false,
+  "state": "alarm",
+  "alarm": true,
   "game_id": "401910187",
   "game": "Portland Trail Blazers at Washington Wizards",
   "opponent": "Washington Wizards",
   "game_start_utc": "2026-12-26T18:00:00+00:00",
   "final_check_il": "2026-12-26T20:00:00+02:00",
   "alarm_at_il": "2026-12-27T03:00:00+02:00",
-  "injury_status": "לא ברשימת הפציעות",
+  "injury_status": "בהרכב",
   "report_game": "401910187",
-  "updated_utc": "2026-12-25T21:00:41.873646+00:00"
+  "updated_utc": "2026-12-26T18:51:01.771431+00:00"
 }
