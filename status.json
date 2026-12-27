@@ -1,13 +1,13 @@
 {
-  "state": "done",
+  "state": "waiting",
   "alarm": false,
-  "game_id": "401910187",
-  "game": "Portland Trail Blazers at Washington Wizards",
-  "opponent": "Washington Wizards",
-  "game_start_utc": "2026-12-26T18:00:00+00:00",
-  "final_check_il": "2026-12-26T20:00:00+02:00",
-  "alarm_at_il": "2026-12-27T03:00:00+02:00",
-  "injury_status": "בהרכב",
+  "game_id": "401910201",
+  "game": "Portland Trail Blazers at Detroit Pistons",
+  "opponent": "Detroit Pistons",
+  "game_start_utc": "2026-12-28T00:00:00+00:00",
+  "final_check_il": "2026-12-28T02:00:00+02:00",
+  "alarm_at_il": "2026-12-28T09:00:00+02:00",
+  "injury_status": null,
   "report_game": "401910187",
-  "updated_utc": "2026-12-27T01:54:12.170702+00:00"
+  "updated_utc": "2026-12-27T07:59:56.955542+00:00"
 }
