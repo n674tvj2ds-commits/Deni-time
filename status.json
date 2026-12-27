@@ -1,6 +1,6 @@
 {
-  "state": "alarm",
-  "alarm": true,
+  "state": "done",
+  "alarm": false,
   "game_id": "401910187",
   "game": "Portland Trail Blazers at Washington Wizards",
   "opponent": "Washington Wizards",
@@ -9,5 +9,5 @@
   "alarm_at_il": "2026-12-27T03:00:00+02:00",
   "injury_status": "בהרכב",
   "report_game": "401910187",
-  "updated_utc": "2026-12-26T18:51:01.771431+00:00"
+  "updated_utc": "2026-12-27T01:54:12.170702+00:00"
 }
